@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>科技丝路，合力共赢</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand-block">
+        <p class="brand-kicker">Data Visualization Final Project</p>
+        <div class="brand-title">科技丝路，合力共赢</div>
+      </div>
+      <nav class="topnav" aria-label="页面导航">
+        <button class="nav-btn" data-view="overview">总览</button>
+        <button class="nav-btn" data-view="country">国家</button>
+        <button class="nav-btn" data-view="discipline">学科</button>
+        <button class="nav-btn" data-view="institution">机构</button>
+      </nav>
+      <div class="view-indicator">
+        <span class="indicator-dot"></span>
+        <span id="view-label">地图开场页</span>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="view-panel active" id="view-overview" data-view-panel="overview">
+        <div class="page-head">
+          <div>
+            <p class="section-kicker">Overview</p>
+            <h2>综合总览页</h2>
+            <p class="section-desc">
+              这一页负责从“全球”自然收束到“中东欧16国”，并把读者分流到国家、学科、机构三个分析入口。
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-layout overview-hero">
+          <div class="hero-map stage-card">
+            <div class="stage-card-head">
+              <div>
+                <p class="section-kicker">Global Entry</p>
+                <h1>从全球合作版图收束到中东欧 16 国</h1>
+              </div>
+            </div>
+            <div class="placeholder placeholder-map">
+              <div class="placeholder-badge">地图主视觉占位</div>
+              <p>这里由负责全球层的同学接入世界地图与中东欧区域高亮。</p>
+            </div>
+          </div>
+
+          <aside class="hero-copy surface">
+            <p class="section-kicker">Question</p>
+            <h2>中国与中东欧科研合作的增长，是否意味着合作关系走向了广泛而均衡的深化？</h2>
+            <p class="lead">
+              总览页同时承担入口和收束作用：先交代全球位置感，再说明为什么接下来要从国家、学科和机构三个层面往下看。
+            </p>
+            <div class="research-note">
+              <p class="research-note-title">阅读路径</p>
+              <ol class="reading-list">
+                <li>先看全球合作版图中的区域位置</li>
+                <li>再收束到中东欧 16 国的增长与均衡</li>
+                <li>最后下钻到学科与机构结构</li>
+              </ol>
+            </div>
+            <div class="hero-tags">
+              <span>全球快照</span>
+              <span>中东欧16国</span>
+              <span>学科与机构下钻</span>
+            </div>
+          </aside>
+        </div>
+
+        <div class="overview-grid">
+          <article class="surface">
+            <div class="card-head">
+              <div>
+                <p class="mini-kicker">收束叙事</p>
+                <h3>全球合作排名 + 中东欧高亮</h3>
+              </div>
+            </div>
+            <div class="split-stage">
+              <div class="placeholder">
+                <div class="placeholder-badge">缩略地图占位</div>
+                <p>全球地图缩略图 / 区域高亮</p>
+              </div>
+              <div class="placeholder">
+                <div class="placeholder-badge">排名图占位</div>
+                <p>全球合作国家排名</p>
+              </div>
+            </div>
+            <p class="insight-line">
+              中东欧并非中国全球合作中体量最大的区域，但在区域合作机制与结构扩散上具有独特意义。
+            </p>
+          </article>
+
+          <article class="surface">
+            <div class="card-head">
+              <div>
+                <p class="mini-kicker">KPI Preview</p>
+                <h3>这一页先告诉读者为什么值得往下看</h3>
+              </div>
+            </div>
+            <div class="kpi-row">
+              <div class="kpi-card">
+                <span class="kpi-label">总合作量</span>
+                <strong>增长信号</strong>
+                <p>放年度增长核心指标</p>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-label">国家集中度</span>
+                <strong>均衡信号</strong>
+                <p>放 Top3 / Top5 等摘要</p>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-label">学科扩散</span>
+                <strong>多元信号</strong>
+                <p>放学科结构变化摘要</p>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-label">机构扩散</span>
+                <strong>权力信号</strong>
+                <p>放机构层核心摘要</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="entry-grid">
+          <article class="entry-card surface">
+            <div class="entry-top">
+              <p class="mini-kicker">Tab 1</p>
+              <h3>国家层</h3>
+            </div>
+            <p>回答“增长是否真实存在、增长发生在谁身上、国家层面是否均衡”。</p>
+            <div class="placeholder entry-thumb">
+              <div class="placeholder-badge">国家层缩略图</div>
+            </div>
+            <button class="ghost-btn" data-go-view="country">进入国家</button>
+          </article>
+
+          <article class="entry-card surface">
+            <div class="entry-top">
+              <p class="mini-kicker">Tab 2</p>
+              <h3>学科层</h3>
+            </div>
+            <p>回答“合作是否从少数学科向更多学科扩散，不同国家更像综合型还是单点型伙伴”。</p>
+            <div class="placeholder entry-thumb">
+              <div class="placeholder-badge">学科层缩略图</div>
+            </div>
+            <button class="ghost-btn" data-go-view="discipline">进入学科</button>
+          </article>
+
+          <article class="entry-card surface">
+            <div class="entry-top">
+              <p class="mini-kicker">Tab 3</p>
+              <h3>机构层</h3>
+            </div>
+            <p>回答“合作是否仍由少数机构主导，还是已经在机构层面出现扩散”。</p>
+            <div class="placeholder entry-thumb">
+              <div class="placeholder-badge">机构层缩略图</div>
+            </div>
+            <button class="ghost-btn" data-go-view="institution">进入机构</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="view-panel" id="view-country" data-view-panel="country">
+        <div class="page-head">
+          <div>
+            <p class="section-kicker">Tab 1</p>
+            <h2>国家层分析</h2>
+            <p class="section-desc">
+              固定回答：增长是否真实存在、增长主要发生在谁身上、国家层面是否走向更均衡。
+            </p>
+          </div>
+        </div>
+
+        <div class="analysis-stack">
+          <article class="surface analysis-block">
+            <div class="block-head">
+              <div>
+                <p class="mini-kicker">Module A</p>
+                <h3>合作总量趋势</h3>
+              </div>
+              <span class="block-tag">时间入口</span>
+            </div>
+            <p class="block-desc">这里预留给趋势图 / 双轴趋势图 / 注释时间轴。后续 hover 年份时，可联动下面国家对比与集中度模块。</p>
+            <div class="placeholder block-placeholder">
+              <div class="placeholder-badge">趋势图容器</div>
+            </div>
+            <p class="figure-note">Figure placeholder: 这一块建议保持横向、时间驱动的阅读方式。</p>
+          </article>
+
+          <div class="two-col">
+            <article class="surface analysis-block">
+              <div class="block-head">
+                <div>
+                  <p class="mini-kicker">Module B</p>
+                  <h3>16国阶段对比</h3>
+                </div>
+                <span class="block-tag">国家结构</span>
+              </div>
+              <p class="block-desc">这里预留给 slope / dumbbell / 排名变化图，展示增长主要发生在谁身上。</p>
+              <div class="placeholder block-placeholder">
+                <div class="placeholder-badge">国家对比图容器</div>
+              </div>
+              <p class="figure-note">Figure placeholder: 建议以排名变化或阶段对比作为主阅读抓手。</p>
+            </article>
+
+            <article class="surface analysis-block">
+              <div class="block-head">
+                <div>
+                  <p class="mini-kicker">Module C</p>
+                  <h3>国家集中度</h3>
+                </div>
+                <span class="block-tag">均衡判断</span>
+              </div>
+              <p class="block-desc">这里预留给 Pareto / 累计占比线 / Lorenz 复合结构图，专门回答“增长是否等于均衡深化”。</p>
+              <div class="placeholder block-placeholder">
+                <div class="placeholder-badge">集中度图容器</div>
+              </div>
+              <p class="figure-note">Figure placeholder: 这一块适合保留“解释卡”空间，不建议只做单一数学曲线。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="view-panel" id="view-discipline" data-view-panel="discipline">
+        <div class="page-head">
+          <div>
+            <p class="section-kicker">Tab 2</p>
+            <h2>学科层分析</h2>
+            <p class="section-desc">
+              固定回答：合作是否从少数学科走向更多学科扩散，不同国家更像综合型还是单点型伙伴。
+            </p>
+          </div>
+        </div>
+
+        <div class="analysis-stack">
+          <div class="two-col wide-left">
+            <article class="surface analysis-block">
+              <div class="block-head">
+                <div>
+                  <p class="mini-kicker">Module A</p>
+                  <h3>整体学科结构变化</h3>
+                </div>
+                <span class="block-tag">主图</span>
+              </div>
+              <p class="block-desc">这里预留给 bump / stacked bars / 学科占比变化图。它负责讲“变化”，而不是仅展示结构。</p>
+              <div class="placeholder block-placeholder tall">
+                <div class="placeholder-badge">学科变化主图容器</div>
+              </div>
+              <p class="figure-note">Figure placeholder: 主图建议坚持直线坐标系，优先服务“变化”而不是造型。</p>
+            </article>
+
+            <article class="surface analysis-block">
+              <div class="block-head">
+                <div>
+                  <p class="mini-kicker">Module B</p>
+                  <h3>学科结构画像</h3>
+                </div>
+                <span class="block-tag">辅助图</span>
+              </div>
+              <p class="block-desc">这里预留给环形图 / 径向结构图，只负责展示当前结构，不承担主变化分析。</p>
+              <div class="placeholder block-placeholder">
+                <div class="placeholder-badge">环形 / 径向图容器</div>
+              </div>
+              <p class="figure-note">Figure placeholder: 作为辅助结构画像使用，更适合与左侧主图联动。</p>
+            </article>
+          </div>
+
+          <article class="surface analysis-block">
+            <div class="block-head">
+              <div>
+                <p class="mini-kicker">Module C</p>
+                <h3>国家-学科热力图</h3>
+              </div>
+              <span class="block-tag">下钻图</span>
+            </div>
+            <p class="block-desc">这里预留给 Heatmap / Reorderable Matrix，并支持按国家总论文数或按学科发文数排序。</p>
+            <div class="placeholder block-placeholder wide">
+              <div class="placeholder-badge">热力图容器</div>
+            </div>
+            <p class="figure-note">Figure placeholder: 这里更像工作台，适合保留排序按钮和局部说明区。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="view-panel" id="view-institution" data-view-panel="institution">
+        <div class="page-head">
+          <div>
+            <p class="section-kicker">Tab 3</p>
+            <h2>机构层分析</h2>
+            <p class="section-desc">
+              固定回答：合作是否仍由少数核心机构主导，还是已经在机构层面出现扩散。
+            </p>
+          </div>
+        </div>
+
+        <div class="analysis-stack">
+          <div class="two-col">
+            <article class="surface analysis-block">
+              <div class="block-head">
+                <div>
+                  <p class="mini-kicker">Module A</p>
+                  <h3>中国侧机构结构</h3>
+                </div>
+                <span class="block-tag">Pareto / Top N</span>
+              </div>
+              <p class="block-desc">这里预留给中国侧机构排名、累计占比与 Top N 控件。</p>
+              <div class="placeholder block-placeholder">
+                <div class="placeholder-badge">中国侧图表容器</div>
+              </div>
+              <p class="figure-note">Figure placeholder: 建议保持结构克制，以排名和累计占比为主。</p>
+            </article>
+
+            <article class="surface analysis-block">
+              <div class="block-head">
+                <div>
+                  <p class="mini-kicker">Module B</p>
+                  <h3>中东欧侧机构结构</h3>
+                </div>
+                <span class="block-tag">Pareto / Top N</span>
+              </div>
+              <p class="block-desc">这里预留给中东欧侧机构排名、累计占比与单侧聚焦切换。</p>
+              <div class="placeholder block-placeholder">
+                <div class="placeholder-badge">中东欧侧图表容器</div>
+              </div>
+              <p class="figure-note">Figure placeholder: 适合和中国侧采用完全一致的坐标与颜色语义。</p>
+            </article>
+          </div>
+
+          <article class="surface analysis-block">
+            <div class="block-head">
+              <div>
+                <p class="mini-kicker">Module C</p>
+                <h3>固定解释卡</h3>
+              </div>
+              <span class="block-tag">detail-on-demand</span>
+            </div>
+            <p class="block-desc">这里后续用于接 hover / click 后的当前机构、所属侧、累计占比和结构含义说明。</p>
+            <div class="placeholder block-placeholder short">
+              <div class="placeholder-badge">解释卡容器</div>
+            </div>
+            <p class="figure-note">Figure placeholder: 用简洁、固定的研究说明口吻，不要写成长段报告。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="./scripts/global.js"></script>
+    <script src="./scripts/country.js"></script>
+    <script src="./scripts/discipline.js"></script>
+    <script src="./scripts/institution.js"></script>
+    <script src="./scripts/main.js"></script>
+  </body>
+</html>
